@@ -1,6 +1,5 @@
-# DevBook
+# DevConnect
 
-[![time tracker](https://wakatime.com/badge/github/Mugilan-Codes/dev-book.svg)](https://wakatime.com/badge/github/Mugilan-Codes/dev-book)
 
 ## Web Programming Project
 
@@ -11,11 +10,12 @@
 
 ### Technologies Used
 
-- [MongoDB](https://www.mongodb.com/)
-- [ExpressJS](https://expressjs.com/)
-- [ReactJS](https://reactjs.org/)
-- [NodeJS](https://nodejs.org/en/)
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+- Redux
 
 ### Created By
 
-    Mugilan E.S.
+    Nirmala Kushwaha
